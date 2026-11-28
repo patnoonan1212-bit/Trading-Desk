@@ -1,8 +1,8 @@
 # Learning review
 
-_Saturday 2026-11-21 20:31 UTC_
+_Saturday 2026-11-28 21:43 UTC_
 
-**Based on 65 trades:** 65 closed paper trades.
+**Based on 82 trades:** 82 closed paper trades.
 A group needs 30+ trades before it counts; fewer is mostly luck.
 
 ## Suggested changes
@@ -15,19 +15,17 @@ _With this many groups, a few will look clear just by chance. That's why only su
 
 | Area | Group | Trades | Win rate | Avg R | Total R | Verdict |
 |---|---|---|---|---|---|---|
-| Direction | short | 42 | 48% | +0.69 | +28.9 | leaning positive |
-| Volatility | normal | 40 | 45% | +0.72 | +28.8 | leaning positive |
-| Market regime | trending down | 30 | 47% | +0.37 | +11.1 | leaning positive |
-| Setup | liquidity sweep | 31 | 42% | +0.46 | +14.2 | leaning positive |
-| Session | overnight | 31 | 32% | +0.54 | +16.9 | leaning positive |
+| Direction | short | 49 | 45% | +0.60 | +29.2 | leaning positive |
+| Volatility | normal | 51 | 39% | +0.59 | +30.1 | leaning positive |
+| Market regime | trending down | 35 | 46% | +0.35 | +12.2 | leaning positive |
 
 ## Exits
 
-- 43% of trades got at least 1R in our favour at some point, 40% reached 2R.
-- 27 were stopped out; 28% of those reached the target afterwards.
+- 39% of trades got at least 1R in our favour at some point, 35% reached 2R.
+- 36 were stopped out; 26% of those reached the target afterwards.
 
 ## The head trader (Claude)
 
-Claude reviewed 89 trade ideas: approved 5, made 69 smaller, passed on 15.
+Claude reviewed 91 trade ideas: approved 6, made 70 smaller, passed on 15.
 The 9 it passed on would have made -4.9R under the rules (0 winners).
-Paper account $64,505 vs $64,074 with the rules alone: Claude has added $432 so far, before its own fees. 
+Paper account $61,936 vs $58,997 with the rules alone: Claude has added $2,939 so far, before its own fees. 

@@ -1,109 +1,111 @@
 {
- "generated": "2026-11-21T20:31:20.134416+00:00",
+ "generated": "2026-11-28T21:43:56.694258+00:00",
  "sources": [
-  "65 closed paper trades"
+  "82 closed paper trades"
  ],
- "trades": 65,
+ "trades": 82,
  "min_trades": 30,
  "groups": [
   {
    "area": "Setup",
    "name": "liquidity_sweep",
-   "trades": 31,
-   "win_rate": 0.41935483870967744,
-   "exp_r": 0.4570645161290323,
-   "total_r": 14.169000000000002,
-   "t": 1.6,
-   "verdict": "leaning positive"
+   "trades": 43,
+   "win_rate": 0.3488372093023256,
+   "exp_r": 0.21441860465116278,
+   "total_r": 9.219999999999999,
+   "t": 0.99,
+   "verdict": "no clear edge"
   },
   {
    "area": "Market regime",
    "name": "trending_down",
-   "trades": 30,
-   "win_rate": 0.4666666666666667,
-   "exp_r": 0.36963333333333337,
-   "total_r": 11.089,
-   "t": 1.65,
+   "trades": 35,
+   "win_rate": 0.45714285714285713,
+   "exp_r": 0.34728571428571425,
+   "total_r": 12.155,
+   "t": 1.57,
    "verdict": "leaning positive"
   },
   {
    "area": "Volatility",
    "name": "normal",
-   "trades": 40,
-   "win_rate": 0.45,
-   "exp_r": 0.7192000000000001,
-   "total_r": 28.768,
-   "t": 1.94,
+   "trades": 51,
+   "win_rate": 0.39215686274509803,
+   "exp_r": 0.590156862745098,
+   "total_r": 30.098,
+   "t": 1.98,
    "verdict": "leaning positive"
   },
   {
    "area": "Session",
    "name": "overnight",
-   "trades": 31,
-   "win_rate": 0.3225806451612903,
-   "exp_r": 0.5441935483870964,
-   "total_r": 16.86999999999999,
-   "t": 1.17,
-   "verdict": "leaning positive"
+   "trades": 46,
+   "win_rate": 0.2608695652173913,
+   "exp_r": 0.19378260869565214,
+   "total_r": 8.913999999999998,
+   "t": 0.63,
+   "verdict": "no clear edge"
+  },
+  {
+   "area": "Direction",
+   "name": "long",
+   "trades": 33,
+   "win_rate": 0.2727272727272727,
+   "exp_r": 0.07330303030303027,
+   "total_r": 2.418999999999999,
+   "t": 0.3,
+   "verdict": "no clear edge"
   },
   {
    "area": "Direction",
    "name": "short",
-   "trades": 42,
-   "win_rate": 0.47619047619047616,
-   "exp_r": 0.6884761904761906,
-   "total_r": 28.916000000000004,
-   "t": 2.0,
+   "trades": 49,
+   "win_rate": 0.4489795918367347,
+   "exp_r": 0.5953265306122448,
+   "total_r": 29.170999999999996,
+   "t": 1.99,
    "verdict": "leaning positive"
+  },
+  {
+   "area": "Scanner score",
+   "name": "60-69",
+   "trades": 32,
+   "win_rate": 0.3125,
+   "exp_r": 0.11471875000000004,
+   "total_r": 3.671000000000001,
+   "t": 0.48,
+   "verdict": "no clear edge"
   }
  ],
  "exits": {
-  "trades": 65,
-  "stopped_out": 27,
-  "stopped_then_target_pct": 0.28,
-  "reached_1r_pct": 0.4307692307692308,
-  "reached_2r_pct": 0.4,
-  "avg_mfe_r": 3.149076923076923,
-  "avg_r": 0.5544153846153846
+  "trades": 82,
+  "stopped_out": 36,
+  "stopped_then_target_pct": 0.2571428571428571,
+  "reached_1r_pct": 0.3902439024390244,
+  "reached_2r_pct": 0.35365853658536583,
+  "avg_mfe_r": 2.7045121951219513,
+  "avg_r": 0.3852439024390243
  },
  "proposals": [],
  "baseline": {},
  "head_trader": {
-  "reviewed": 89,
-  "approved": 5,
-  "reduced": 69,
+  "reviewed": 91,
+  "approved": 6,
+  "reduced": 70,
   "rejected": 15,
-  "rejected_rules_r": -4.91,
+  "rejected_rules_r": -4.89,
   "rejected_rules_wins": 0,
   "rejected_known": 9,
-  "dollars_saved": -3608.76,
-  "paper_equity": 64505.15,
-  "rules_only_equity": 64073.55,
+  "dollars_saved": -2876.66,
+  "paper_equity": 61936.0,
+  "rules_only_equity": 58997.35,
   "decisions": [
-   {
-    "action": "reduced",
-    "symbol": "MCL",
-    "ts": "2026-11-12 20:14:00+00:00",
-    "reason": "This short bets against a steady all-day rally in oil (about $86.2 to $89) that is backed by bullish Iran and supply news, and the 'sweep' above 89.09 was only 5 cents with a weak close back below. The fading volume on the push higher and the tight stop make it worth a try, but the desk's liquidity-sweep record is mediocre (+0.16R average), so take half size on a good day rather than give back gai",
-    "rules_r": null,
-    "rules_pnl": null,
-    "factor": 0.5
-   },
-   {
-    "action": "reduced",
-    "symbol": "MCL",
-    "ts": "2026-11-13 06:59:00+00:00",
-    "reason": "The breakout is real: an orderly climb, rising volume, and a stop below the 88.34 low. But the latest bar was pushed back from 89.19 to close right at the breakout level, and our last five squeeze breakouts have roughly broken even. A 90.53 target is also a long way to travel in quiet overnight crude, so take it at three-quarter size.",
-    "rules_r": null,
-    "rules_pnl": null,
-    "factor": 0.75
-   },
    {
     "action": "reduced",
     "symbol": "MES",
     "ts": "2026-11-13 08:44:00+00:00",
     "reason": "The sweep below 7600 is real, but the reclaim is weak: the bar closed only about 3 points back above the level, in the middle of its range. That comes after a steady overnight slide of lower highs from 7640, so buyers have not yet shown they are in control. The 7648.75 target also sits above the overnight high in a choppy, quiet market, so take the trade at three-quarter size.",
-    "rules_r": 2.338,
+    "rules_r": 2.315,
     "rules_pnl": 815.15,
     "factor": 0.75
    },
@@ -112,7 +114,7 @@
     "symbol": "MGC",
     "ts": "2026-11-13 10:29:00+00:00",
     "reason": "Gold has mostly moved sideways between about 3892 and 3910 for four hours since the 00:45 drop. This short is entered mid-range on light volume, and the 3852 target needs a clean break of the 3892-3895 lows first. The bearish news and a sensible stop above the range highs support taking it, but our pullback trades have barely broken even lately, so half size.",
-    "rules_r": 0.557,
+    "rules_r": 0.551,
     "rules_pnl": 194.9,
     "factor": 0.5
    },
@@ -139,7 +141,7 @@
     "symbol": "MES",
     "ts": "2026-11-15 23:59:00+00:00",
     "reason": "This is a minimum-score short against a fresh Sunday gap-up that is still pushing higher on thin overnight volume. The 'rejection' is weak: the last bar closed only about 1.5 points back inside the band. The tight stop limits the damage, but with this desk's mediocre recent mean-reversion results, take it at half size.",
-    "rules_r": 10.896,
+    "rules_r": 10.787,
     "rules_pnl": 3832.3,
     "factor": 0.5
    },
@@ -148,7 +150,7 @@
     "symbol": "MNQ",
     "ts": "2026-11-15 23:59:00+00:00",
     "reason": "The bearish Nvidia headline and the open gap above Friday's 28035 close support a short, but the 'swept high' was set only one bar earlier. The sweep bar barely closed below it in thin Sunday-evening trading, and price has rallied strongly since the open despite the bad news. With a marginal 51.5 score and an 11:1 target well below Friday's lows that looks optimistic, take it at half size.",
-    "rules_r": 4.979,
+    "rules_r": 4.929,
     "rules_pnl": 1751.1,
     "factor": 0.5
    },
@@ -157,7 +159,7 @@
     "symbol": "MGC",
     "ts": "2026-11-16 02:44:00+00:00",
     "reason": "The downtrend story is weak: gold has mostly been chopping in a 3862\u20133905 range since Friday, and the 21:00 bar was a strong high-volume rally off the lows. The 3862 low sits in the way of the far target, and the stop is slightly inside Sunday's 3904.6 high. Soft China and Japan data also gives gold mild support, so take it at half size rather than skip it.",
-    "rules_r": 3.56,
+    "rules_r": 3.525,
     "rules_pnl": 2584.9,
     "factor": 0.5
    },
@@ -166,7 +168,7 @@
     "symbol": "MNQ",
     "ts": "2026-11-17 03:44:00+00:00",
     "reason": "The bearish Nvidia news and the hourly downtrend support the short, and the existing MES short's stop already locks in profit, so it adds little real risk. But the 'sweep' is weak: price has climbed steadily from 27180 for four hours, and this bar closed only about 7 points back below the 27445 level. Half size until the rejection proves itself, especially with Tuesday's retail sales data ahead if",
-    "rules_r": 1.45,
+    "rules_r": 1.437,
     "rules_pnl": 1136.7,
     "factor": 0.5
    },
@@ -175,7 +177,7 @@
     "symbol": "MCL",
     "ts": "2026-11-17 11:44:00+00:00",
     "reason": "The sweep above 86.19 is real, but the rejection is weak: the bar closed right where it opened, against a steady overnight rally from 84.64, and the 84.64 target needs that whole rally to unwind. The news on oil leans bullish (Iran tension), and this short adds to our existing gold short, which is exposed to the same geopolitical risk, so take it at half size.",
-    "rules_r": -0.926,
+    "rules_r": -0.918,
     "rules_pnl": -749.9,
     "factor": 0.5
    },
@@ -193,7 +195,7 @@
     "symbol": "MES",
     "ts": "2026-11-17 14:29:00+00:00",
     "reason": "The evidence lines up for a short. The hourly trend is down, the morning bounce to 7456 has faded on rising volume, and the news (Nvidia weakness, a Fed official floating more hikes, soft retail sales) leans bearish. The stop sits above the morning high, which is real structure. Expect a choppy cash open in one minute and possible support at the 7395 overnight low on the way to target.",
-    "rules_r": 1.082,
+    "rules_r": 1.072,
     "rules_pnl": 865.7,
     "factor": null
    },
@@ -202,8 +204,8 @@
     "symbol": "MCL",
     "ts": "2026-11-17 14:29:00+00:00",
     "reason": "The sweep above 87.24 is real, but this short fights a steady six-hour climb on rising volume while Hormuz headlines push oil higher, and the 27-cent stop is easy for a single headline to knock out. We are also already short gold, which would lose on the same escalation news, so take it at half size.",
-    "rules_r": 0.519,
-    "rules_pnl": 415.7,
+    "rules_r": 0.591,
+    "rules_pnl": 477.0,
     "factor": 0.5
    },
    {
@@ -211,7 +213,7 @@
     "symbol": "MNQ",
     "ts": "2026-11-17 19:59:00+00:00",
     "reason": "The short fits the downtrend and the bearish tech news, and the existing MES short already has its stop locked in profit. I'm taking it at half size because it's late in the session, today's low at 26659 sits only about 1R away as a likely bounce point before the far 26039 target, and the desk's pullback trades have barely broken even, so I'd rather protect today's +4.7% gain.",
-    "rules_r": -0.604,
+    "rules_r": -0.599,
     "rules_pnl": -507.2,
     "factor": 0.5
    },
@@ -220,7 +222,7 @@
     "symbol": "MES",
     "ts": "2026-11-17 21:44:00+00:00",
     "reason": "The short fits the bearish backdrop, and the last bar was rejected sharply from 7390 back below VWAP, so the idea is sound. But it is the thin overnight session, and the market has chopped between about 7310 and 7390 all day, so reaching the 7262 target means breaking well below the day's lows. A slightly smaller size also protects today's +3% gain.",
-    "rules_r": -1.282,
+    "rules_r": -1.269,
     "rules_pnl": -1046.0,
     "factor": 0.75
    },
@@ -229,8 +231,8 @@
     "symbol": "MCL",
     "ts": "2026-11-18 03:44:00+00:00",
     "reason": "Crude has been stepping lower all evening and just broke below the 85.00 floor it had tested several times, on the strongest volume in hours. The bearish inventory news supports the move, and the stop sits above the last bounce high. The open gold short is a different market and doesn't stack meaningful risk, and no scheduled releases are due before morning; the main risk is Iran headlines lifting",
-    "rules_r": 0.928,
-    "rules_pnl": 761.8,
+    "rules_r": 1.032,
+    "rules_pnl": 855.1,
     "factor": null
    },
    {
@@ -238,7 +240,7 @@
     "symbol": "MES",
     "ts": "2026-11-18 09:44:00+00:00",
     "reason": "The sweep setup has a good track record here, but price has been grinding higher since 02:30 on solid volume and the rejection bar closed only slightly below the swept high. The news desk also leans bullish on Nvidia's earnings, and the target sits below the overnight lows, so we take it at half size.",
-    "rules_r": 1.69,
+    "rules_r": 1.671,
     "rules_pnl": 1412.0,
     "factor": 0.5
    },
@@ -247,7 +249,7 @@
     "symbol": "MNQ",
     "ts": "2026-11-18 09:44:00+00:00",
     "reason": "The sweep is real, and the desk's record on this setup is strong. But it is shorting the Nasdaq against a clear overnight climb from about 27,160 and against bullish Nvidia earnings news, and the 'high' it swept was only the previous bar's high. Take it at half size, since the target below the overnight lows is a long way off on a day when tech has a tailwind.",
-    "rules_r": 1.629,
+    "rules_r": 1.611,
     "rules_pnl": 453.6,
     "factor": 0.5
    },
@@ -274,7 +276,7 @@
     "symbol": "MES",
     "ts": "2026-11-18 16:29:00+00:00",
     "reason": "This buys against a clear intraday downtrend: every 15-minute high since 10:00 has been lower, and the sweep bar closed only 3 points above the 7320.50 low it reclaimed, so the reversal is not yet convincing. The target near 7411 also has to clear sellers around 7345 and 7375-7390. The desk's sweep record is strong, so take it, but at half size to protect a +3.8% day on a borderline 52.6 score.",
-    "rules_r": 2.449,
+    "rules_r": 2.423,
     "rules_pnl": 2122.3,
     "factor": 0.5
    },
@@ -292,7 +294,7 @@
     "symbol": "MCL",
     "ts": "2026-11-19 00:14:00+00:00",
     "reason": "Crude is in an hourly downtrend, and it has stalled for hours under the 82.2\u201382.4 bounce high. The stop sits above that chop, there are no scheduled releases, and our open stock-index longs aren't meaningfully tied to oil. The first real test is the 81.75 afternoon low; the 79.37 target is ambitious, so let the trade prove itself past 81.75 and the 80.94 low.",
-    "rules_r": -0.975,
+    "rules_r": -0.965,
     "rules_pnl": -866.3,
     "factor": null
    },
@@ -310,8 +312,8 @@
     "symbol": "MCL",
     "ts": "2026-11-19 02:59:00+00:00",
     "reason": "The setup itself is reasonable: oil spiked to 83.10 on heavy volume and then gave the whole move back, and the stop sits above that spike high. But the account is already down 1.39% today after two losses in a row, including a full -$960 loser on this same MCL pullback setup. Price is also sitting right on the 81.7\u201382.2 range that has held all day, so we take it at half size rather than risk endin",
-    "rules_r": -0.846,
-    "rules_pnl": -758.2,
+    "rules_r": -0.979,
+    "rules_pnl": -886.9,
     "factor": 0.5
    },
    {
@@ -349,6 +351,24 @@
     "rules_r": -0.079,
     "rules_pnl": -76.35,
     "factor": 0.5
+   },
+   {
+    "action": "reduced",
+    "symbol": "MGC",
+    "ts": "2026-11-22 23:29:00+00:00",
+    "reason": "The sweep and rejection above 3587 is a real signal, but gold gapped up about $30 at the Sunday open on safe-haven buying, the news desk leans bullish for gold, and our last two gold sweep trades both lost. The 3503 target also needs the gap filled and Friday's lows broken in thin overnight trading, so take it at half size.",
+    "rules_r": -0.817,
+    "rules_pnl": -790.8,
+    "factor": 0.5
+   },
+   {
+    "action": "approved",
+    "symbol": "MNQ",
+    "ts": "2026-11-23 01:29:00+00:00",
+    "reason": "Sunday's rally has stalled at 25,880-25,910 for over an hour, and the latest bar poked above that ceiling and closed back below on the heaviest volume since the open. Shorting there goes with the bearish trend and news, and the stop sits just above the failed high. The first objective (Friday's low) is ambitious, but the gap back toward Friday's 25,126 close is a realistic first leg, and the risk ",
+    "rules_r": -0.814,
+    "rules_pnl": -777.6,
+    "factor": null
    }
   ]
  },
