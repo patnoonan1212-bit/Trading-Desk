@@ -1,19 +1,29 @@
 {
- "generated": "2026-11-28T21:43:56.694258+00:00",
+ "generated": "2026-12-05T21:53:41.689628+00:00",
  "sources": [
-  "82 closed paper trades"
+  "113 closed paper trades"
  ],
- "trades": 82,
+ "trades": 113,
  "min_trades": 30,
  "groups": [
   {
    "area": "Setup",
    "name": "liquidity_sweep",
-   "trades": 43,
-   "win_rate": 0.3488372093023256,
-   "exp_r": 0.21441860465116278,
-   "total_r": 9.219999999999999,
-   "t": 0.99,
+   "trades": 58,
+   "win_rate": 0.3103448275862069,
+   "exp_r": 0.11393103448275864,
+   "total_r": 6.608000000000001,
+   "t": 0.63,
+   "verdict": "no clear edge"
+  },
+  {
+   "area": "Setup",
+   "name": "pullback",
+   "trades": 30,
+   "win_rate": 0.4,
+   "exp_r": 0.20673333333333332,
+   "total_r": 6.202,
+   "t": 1.0,
    "verdict": "no clear edge"
   },
   {
@@ -29,62 +39,92 @@
   {
    "area": "Volatility",
    "name": "normal",
-   "trades": 51,
-   "win_rate": 0.39215686274509803,
-   "exp_r": 0.590156862745098,
-   "total_r": 30.098,
-   "t": 1.98,
+   "trades": 67,
+   "win_rate": 0.3582089552238806,
+   "exp_r": 0.3848805970149254,
+   "total_r": 25.787,
+   "t": 1.59,
+   "verdict": "leaning positive"
+  },
+  {
+   "area": "Session",
+   "name": "london",
+   "trades": 32,
+   "win_rate": 0.375,
+   "exp_r": 0.2718125,
+   "total_r": 8.698,
+   "t": 1.01,
    "verdict": "leaning positive"
   },
   {
    "area": "Session",
    "name": "overnight",
-   "trades": 46,
-   "win_rate": 0.2608695652173913,
-   "exp_r": 0.19378260869565214,
-   "total_r": 8.913999999999998,
-   "t": 0.63,
+   "trades": 70,
+   "win_rate": 0.2857142857142857,
+   "exp_r": 0.13047142857142854,
+   "total_r": 9.132999999999997,
+   "t": 0.6,
    "verdict": "no clear edge"
+  },
+  {
+   "area": "Weekday",
+   "name": "Tuesday",
+   "trades": 34,
+   "win_rate": 0.29411764705882354,
+   "exp_r": -0.1812352941176471,
+   "total_r": -6.162000000000002,
+   "t": -1.07,
+   "verdict": "leaning negative"
   },
   {
    "area": "Direction",
    "name": "long",
-   "trades": 33,
-   "win_rate": 0.2727272727272727,
-   "exp_r": 0.07330303030303027,
-   "total_r": 2.418999999999999,
-   "t": 0.3,
+   "trades": 57,
+   "win_rate": 0.2982456140350877,
+   "exp_r": 0.03787719298245612,
+   "total_r": 2.158999999999999,
+   "t": 0.22,
    "verdict": "no clear edge"
   },
   {
    "area": "Direction",
    "name": "short",
-   "trades": 49,
-   "win_rate": 0.4489795918367347,
-   "exp_r": 0.5953265306122448,
-   "total_r": 29.170999999999996,
-   "t": 1.99,
+   "trades": 56,
+   "win_rate": 0.4107142857142857,
+   "exp_r": 0.4447321428571428,
+   "total_r": 24.904999999999998,
+   "t": 1.65,
+   "verdict": "leaning positive"
+  },
+  {
+   "area": "Scanner score",
+   "name": "50-59",
+   "trades": 34,
+   "win_rate": 0.3235294117647059,
+   "exp_r": 0.5200882352941175,
+   "total_r": 17.682999999999996,
+   "t": 1.24,
    "verdict": "leaning positive"
   },
   {
    "area": "Scanner score",
    "name": "60-69",
-   "trades": 32,
-   "win_rate": 0.3125,
-   "exp_r": 0.11471875000000004,
-   "total_r": 3.671000000000001,
-   "t": 0.48,
+   "trades": 43,
+   "win_rate": 0.3023255813953488,
+   "exp_r": 0.019069767441860484,
+   "total_r": 0.8200000000000008,
+   "t": 0.1,
    "verdict": "no clear edge"
   }
  ],
  "exits": {
-  "trades": 82,
-  "stopped_out": 36,
-  "stopped_then_target_pct": 0.2571428571428571,
-  "reached_1r_pct": 0.3902439024390244,
-  "reached_2r_pct": 0.35365853658536583,
-  "avg_mfe_r": 2.7045121951219513,
-  "avg_r": 0.3852439024390243
+  "trades": 113,
+  "stopped_out": 56,
+  "stopped_then_target_pct": 0.3333333333333333,
+  "reached_1r_pct": 0.36283185840707965,
+  "reached_2r_pct": 0.3274336283185841,
+  "avg_mfe_r": 2.357433628318584,
+  "avg_r": 0.23950442477876102
  },
  "proposals": [],
  "baseline": {},
@@ -97,8 +137,8 @@
   "rejected_rules_wins": 0,
   "rejected_known": 9,
   "dollars_saved": -2876.66,
-  "paper_equity": 61936.0,
-  "rules_only_equity": 58997.35,
+  "paper_equity": 59804.85,
+  "rules_only_equity": 57658.35,
   "decisions": [
    {
     "action": "reduced",
